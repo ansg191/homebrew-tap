@@ -12,9 +12,10 @@ class Libgcrypt < Formula
   end
 
   bottle do
-    root_url "https://github.com/ansg191/homebrew-tap/releases/download/libgcrypt-1.12.4_1"
-    sha256 cellar: :any, arm64_tahoe:  "23564634775eb20a2e244f0d120b17a1004100d92a39fedec293dbed25654baa"
-    sha256 cellar: :any, x86_64_linux: "223f1dbb7c72e23190b84d56963d80630fea5d56cdbc4687cb6426480b8b230c"
+    root_url "https://github.com/ansg191/homebrew-tap/releases/download/libgcrypt-1.12.5"
+    sha256 cellar: :any, arm64_golden_gate: "560f9639fd902cf76f6bb804d7b1eeacc985af297ed33f5e96ef56813f734678"
+    sha256 cellar: :any, arm64_tahoe:       "cb7e9bb10b7eb26282feb20e742b837fe336bc63a618296c668ff81852be5de9"
+    sha256 cellar: :any, x86_64_linux:      "d2b29995a46a2327c01635a7286bbb96084373a291b633fb06f08f2a2882dd56"
   end
 
   depends_on "autoconf" => :build
