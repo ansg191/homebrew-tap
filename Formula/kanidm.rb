@@ -12,11 +12,11 @@ class Kanidm < Formula
   end
 
   bottle do
-    root_url "https://github.com/ansg191/homebrew-tap/releases/download/kanidm-1.12.2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "aa5496e6c07c121bd22d8ef96d9782f20981cd79a2ec7e0def8ef01823d2e861"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cc7221b211c6a1977ce8bd00a26576fa56c331b0fccd8fa98a6636b4fe49a875"
-    sha256 cellar: :any,                 arm64_linux:       "a8ccade72876646cfe482d9def01126e466747ca79e9fc46ae3065cab1dc1f8c"
-    sha256 cellar: :any,                 x86_64_linux:      "d5f6b996e41a9b3381f15fcdb9c6075e8856d0140685d5231240b28184fd0dc5"
+    root_url "https://github.com/ansg191/homebrew-tap/releases/download/kanidm-1.12.3"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cdbd9eca139578451e3c5ecdecbf0c1160a903f7066b3887ac396cdf6f73865e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ed2e9909693c45163c36cb4ca0d2cf52251a1eb323483f454047ebf73ca733d8"
+    sha256 cellar: :any,                 arm64_linux:       "fac71a0e3f53012a4355850a14b95fc59a27eded688a9466f91c35f3d75af082"
+    sha256 cellar: :any,                 x86_64_linux:      "e0b0b5267a377bdc9356aec1b9476d4d12c4573d2b6cb18d58f4b14bddf56eba"
   end
 
   depends_on "rust" => :build
