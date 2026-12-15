@@ -1,8 +1,8 @@
 class Vulnx < Formula
   desc "Modern CLI for exploring vulnerability data"
   homepage "https://github.com/projectdiscovery/vulnx"
-  url "https://github.com/projectdiscovery/vulnx/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "10255d08ee85fec2eac021508734302648fbdf375152689356367947dc366ab1"
+  url "https://github.com/projectdiscovery/vulnx/archive/refs/tags/v2.1.2.tar.gz"
+  sha256 "213cf99cb275acf8fd79681eada2dcfbb50be2b2c9f87f81a37a4db2cf391119"
   license "MIT"
   head "https://github.com/projectdiscovery/vulnx.git", branch: "main"
 
