@@ -12,11 +12,11 @@ class Vulnx < Formula
   end
 
   bottle do
-    root_url "https://github.com/ansg191/homebrew-tap/releases/download/vulnx-2.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d22a05a3655bcab04a8fbaabc6445ea5d9012ffd1fe00df54cca06dad1199fc9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5a9086a59b1618d0c90358be6712de253b12f3bbb19615bc6d01f3bd59921383"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6f7ec6585ca8b7b482fccfa783f2803d68daf93e1a332c43385b217a5166c52d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "cee001534e96e7bab8d4399a1f4a798c5f300f7a8943993426cc03c268105b58"
+    root_url "https://github.com/ansg191/homebrew-tap/releases/download/vulnx-2.1.2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "77973cac8be7071c738ed270645a31f6cc346815158c163cfe97a5f01be3e585"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6a7c7b09016f4fbd1a28e29766289371e803c61cbef1047494b721a8126ed390"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "9500ad46382e9910867714592edee17b06c152ab4db96156647f264a516f74a1"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "40d537c9656cb6b9cd1e1235c4e5ecdb199129bbe87a23c92278344e0c56fd72"
   end
 
   depends_on "go" => :build
