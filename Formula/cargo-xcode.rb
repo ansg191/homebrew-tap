@@ -6,6 +6,12 @@ class CargoXcode < Formula
   license "MIT"
   head "https://gitlab.com/kornelski/cargo-xcode.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/ansg191/homebrew-tap/releases/download/cargo-xcode-1.11.2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bad7792dec111c0f8db9ba5757c87dfb77964b288f376457862ca62b43168ee7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a185266ab68eb5c66e9b3ee776c5935ac4ccd51263d1ca944e1fc06b0c16e944"
+  end
+
   depends_on "rust" => [:build, :test]
   depends_on :macos
 
